@@ -51,3 +51,9 @@ The lowest nested-CV RMSE wins. The gap between tree models is smaller than the 
 - The model file is loaded with joblib; only load files you created.
 
 Data: CDC YRBS 2023, packaged by Persistfolio (CC BY 4.0 for their work).
+
+## Streamlit app
+Run `streamlit run app.py`. Tabs: Predict, EDA, Model results.
+
+## Streamlit app
+Run `streamlit run app.py`. Tabs: Predict, EDA, Model results.
