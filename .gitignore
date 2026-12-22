@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+models/
+data/*.csv
+data/*.tmp
+.ipynb_checkpoints/
+.env
